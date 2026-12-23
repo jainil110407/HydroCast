@@ -1,0 +1,5 @@
+# HTTP client for fetching Open-Meteo rainfall data
+requests>=2.31,<3.0
+
+# IANA timezone database (required on Windows for zoneinfo "Asia/Kolkata")
+tzdata>=2024.1
