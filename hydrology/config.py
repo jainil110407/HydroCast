@@ -148,7 +148,11 @@ ACCUMULATION_RISK_THRESHOLDS_M3 = {
     "moderate": 5000.0,
     "high": 15000.0,
 }
-
+# Simulated one-way series connection; not a surveyed municipal network.
+SIMULATED_DRAINAGE_CONNECTIONS = (
+    ("inlet_node", "collector_pipe"),
+    ("collector_pipe", "main_trunk_outfall"),
+)
 
 def print_config_summary() -> None:
     """Print key settings so the developer can verify configuration quickly."""
