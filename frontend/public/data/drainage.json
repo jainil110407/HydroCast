@@ -1,0 +1,529 @@
+{
+  "metadata": {
+    "module": "hydrology.simulation.drainage_model",
+    "model_type": "SIMULATED",
+    "assumption": "Configured components are assumed to connect in series. This is not real Vadodara municipal drainage infrastructure.",
+    "flow_units": "m^3/second",
+    "record_count": 48,
+    "status_counts": {
+      "not_estimated_missing_runoff": 48
+    }
+  },
+  "components": [
+    {
+      "drainage_id": "SIM_INLET_NODE",
+      "node_key": "inlet_node",
+      "capacity_m3_per_second": 2.5,
+      "capacity_status": "SIMULATED_ASSUMPTION",
+      "data_status": "SIMULATED"
+    },
+    {
+      "drainage_id": "SIM_COLLECTOR_PIPE",
+      "node_key": "collector_pipe",
+      "capacity_m3_per_second": 5.0,
+      "capacity_status": "SIMULATED_ASSUMPTION",
+      "data_status": "SIMULATED"
+    },
+    {
+      "drainage_id": "SIM_MAIN_TRUNK_OUTFALL",
+      "node_key": "main_trunk_outfall",
+      "capacity_m3_per_second": 8.0,
+      "capacity_status": "SIMULATED_ASSUMPTION",
+      "data_status": "SIMULATED"
+    }
+  ],
+  "connections": [
+    {
+      "from_node_id": "SIM_INLET_NODE",
+      "to_node_id": "SIM_COLLECTOR_PIPE",
+      "data_status": "SIMULATED"
+    },
+    {
+      "from_node_id": "SIM_COLLECTOR_PIPE",
+      "to_node_id": "SIM_MAIN_TRUNK_OUTFALL",
+      "data_status": "SIMULATED"
+    }
+  ],
+  "records": [
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-22T19:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-22T20:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-22T21:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-22T22:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-22T23:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T00:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T01:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T02:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T03:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T04:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T05:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T06:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T07:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T08:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T09:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T10:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T11:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T12:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T13:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T14:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T15:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T16:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T17:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T18:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T19:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T20:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T21:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T22:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-23T23:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T00:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T01:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T02:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T03:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T04:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T05:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T06:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T07:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T08:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T09:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T10:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T11:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T12:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T13:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T14:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T15:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T16:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T17:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "runoff_m3_per_second": null,
+      "drainage_outflow_m3_per_second": null,
+      "network_capacity_m3_per_second": 2.5,
+      "bottleneck_drainage_id": "SIM_INLET_NODE",
+      "capacity_status": "not_estimated_missing_runoff",
+      "data_status": "SIMULATED"
+    }
+  ]
+}
