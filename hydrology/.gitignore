@@ -1,0 +1,20 @@
+# Virtual environment & Python cache (never commit)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Raw & intermediate rainfall data (never commit)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Secrets & local env files (never commit)
+.env
+*.key
+*.pem
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
