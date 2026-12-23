@@ -5,10 +5,10 @@ const isDemo = (import.meta.env.VITE_DATA_MODE ?? 'demo').toLowerCase() === 'dem
 function Navbar() {
   return (
     <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-slate-700/70 bg-hydro-surface px-4 md:px-6">
-      <div className="flex items-center gap-3 md:ml-60">
+      <div className="flex items-center gap-3">
         <Droplets className="text-hydro-cyan" aria-hidden="true" size={23} />
         <div>
-          <p className="text-sm font-semibold tracking-wide text-white">HydroCast</p>
+          <p className="text-base font-bold tracking-wide text-white">HydroCast</p>
           <p className="text-xs text-slate-400">Vadodara, Gujarat</p>
         </div>
       </div>
