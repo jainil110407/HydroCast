@@ -66,3 +66,10 @@ NEIGHBOR_WINDOW_PX = 9          # 9x9 pixels ≈ 270 m x 270 m local neighborhoo
 REL_ELEV_THRESHOLD_M = -0.8     # Flag cell if >= 0.8 m below local neighborhood median
 DEPRESSION_THRESHOLD_M = 0.3    # Flag cell if filled-surface depth >= 0.3 m
 MIN_CLUSTER_CELLS = 2           # Ignore isolated single-pixel noise
+# ---------------------------------------------------------------------------
+# 7. Road extraction settings for extract_roads.py (Step 4)
+# ---------------------------------------------------------------------------
+OSM_NETWORK_TYPE = "drive"       # drivable roads for safe-route prediction
+OSM_ROAD_SAMPLE_STEP_M = 30.0    # sample elevation every ~30 m along each road
+ROADS_RAW_GRAPHML_PATH = DATA_PROCESSED_DIR / "roads_raw.graphml"
+ROADS_SOURCE_ATTRIBUTION = "© OpenStreetMap contributors (ODbL)"
