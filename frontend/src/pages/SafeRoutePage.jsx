@@ -317,8 +317,8 @@ function handleDestinationChange(value) {
   routeGeometry={routeState.result?.route?.geometry ?? null}
 />
           <p className="mt-2 text-xs text-slate-500">
-            Reference map only. No route geometry, distance, ETA, or
-            road-safety recommendation is generated.
+            The map shows calculated route geometry and distance. It does not
+            include live flood-safety assessment or ETA.
           </p>
         </div>
       </div>

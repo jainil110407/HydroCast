@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL?.trim()
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL?.trim() || ''
 const DEFAULT_TIMEOUT_MS = 10000
 
 export class ApiError extends Error {
@@ -10,10 +10,6 @@ export class ApiError extends Error {
 }
 
 export async function requestApi(path, options = {}) {
-  if (!API_BASE_URL) {
-    throw new ApiError('Live API is not configured.')
-  }
-
   const { timeoutMs = DEFAULT_TIMEOUT_MS, ...fetchOptions } = options
   const controller = new AbortController()
   const timeoutId = window.setTimeout(
@@ -22,7 +18,10 @@ export async function requestApi(path, options = {}) {
   )
 
   try {
-    const response = await fetch(new URL(path, API_BASE_URL), {
+    const url = API_BASE_URL
+      ? new URL(path, `${API_BASE_URL.replace(/\/$/, '')}/`)
+      : path
+    const response = await fetch(url, {
       ...fetchOptions,
       signal: controller.signal,
     })

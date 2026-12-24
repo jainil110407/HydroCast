@@ -143,13 +143,14 @@ def build_features(inputs: dict[str, Any]) -> dict[str, Any]:
             "precipitation_mm",
             issues,
         )
+        raw_intensity = rainfall.get("rainfall_intensity_mm_per_hour")
         intensity = _number(
-            rainfall.get("rainfall_intensity_mm_per_hour"),
+            raw_intensity,
             "rainfall_intensity_mm_per_hour",
             issues,
         )
 
-        if intensity is None and precipitation is not None:
+        if intensity is None and raw_intensity is None and precipitation is not None:
             interval_hours = _number(
                 rainfall.get("interval_hours"),
                 "interval_hours",

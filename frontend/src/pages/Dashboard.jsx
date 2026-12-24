@@ -73,9 +73,9 @@ function Dashboard() {
         />
         <StatCard
           label="Safe routing"
-          value="Not connected"
-          detail="Route API requires OSM node IDs"
-          tone="warning"
+          value="Connected"
+          detail="Shortest-distance route by road node"
+          tone="cyan"
         />
       </div>
 
