@@ -1,0 +1,4888 @@
+{
+  "status": "partial",
+  "model_status": "ready",
+  "prediction_method": "rule_based_screening",
+  "predictions": [
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0001",
+      "area_id": "AREA_0001",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.53
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0008",
+      "area_id": "AREA_0002",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.81
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0047",
+      "area_id": "AREA_0003",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.14
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0051",
+      "area_id": "AREA_0004",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.73
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0071",
+      "area_id": "AREA_0005",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.17
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0000_c0080",
+      "area_id": "AREA_0006",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.69
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0001_c0037",
+      "area_id": "AREA_0007",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.39
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0001_c0067",
+      "area_id": "AREA_0008",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.3
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0002_c0018",
+      "area_id": "AREA_0009",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.77
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0002_c0021",
+      "area_id": "AREA_0010",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.47
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0002_c0032",
+      "area_id": "AREA_0011",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.2
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0003_c0015",
+      "area_id": "AREA_0012",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.98
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0003_c0076",
+      "area_id": "AREA_0013",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 39.64
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0004_c0026",
+      "area_id": "AREA_0014",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.81
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0004_c0069",
+      "area_id": "AREA_0015",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.22
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0004_c0079",
+      "area_id": "AREA_0016",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.05
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0005_c0022",
+      "area_id": "AREA_0017",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.52
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0005_c0032",
+      "area_id": "AREA_0018",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.48
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0005_c0047",
+      "area_id": "AREA_0019",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.02
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0006_c0041",
+      "area_id": "AREA_0020",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.9
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0006_c0064",
+      "area_id": "AREA_0021",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.52
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0006_c0078",
+      "area_id": "AREA_0022",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.96
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0007_c0013",
+      "area_id": "AREA_0023",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.81
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0008_c0008",
+      "area_id": "AREA_0024",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.52
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0009_c0001",
+      "area_id": "AREA_0025",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.26
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0010_c0005",
+      "area_id": "AREA_0026",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.27
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0010_c0027",
+      "area_id": "AREA_0027",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.08
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0010_c0031",
+      "area_id": "AREA_0028",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.9
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0011_c0084",
+      "area_id": "AREA_0029",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.61
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0012_c0039",
+      "area_id": "AREA_0030",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.67
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0013_c0071",
+      "area_id": "AREA_0031",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.51
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0013_c0074",
+      "area_id": "AREA_0032",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.77
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0014_c0051",
+      "area_id": "AREA_0033",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.04
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0016_c0033",
+      "area_id": "AREA_0034",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.8
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0017_c0038",
+      "area_id": "AREA_0035",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.93
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0018_c0030",
+      "area_id": "AREA_0036",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.81
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0018_c0047",
+      "area_id": "AREA_0037",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.53
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0019_c0085",
+      "area_id": "AREA_0038",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.59
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0020_c0023",
+      "area_id": "AREA_0039",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.07
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0020_c0051",
+      "area_id": "AREA_0040",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.75
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0021_c0009",
+      "area_id": "AREA_0041",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.92
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0021_c0039",
+      "area_id": "AREA_0042",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 38.66
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0023_c0032",
+      "area_id": "AREA_0043",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.76
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0023_c0045",
+      "area_id": "AREA_0044",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.28
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0024_c0065",
+      "area_id": "AREA_0045",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.74
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0025_c0015",
+      "area_id": "AREA_0046",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.47
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0025_c0057",
+      "area_id": "AREA_0047",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 33.87
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0027_c0023",
+      "area_id": "AREA_0048",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.65
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0027_c0054",
+      "area_id": "AREA_0049",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.47
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0027_c0063",
+      "area_id": "AREA_0050",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.16
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0028_c0087",
+      "area_id": "AREA_0051",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.21
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0030_c0030",
+      "area_id": "AREA_0052",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.3
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0030_c0084",
+      "area_id": "AREA_0053",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.12
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0032_c0060",
+      "area_id": "AREA_0054",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.16
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0033_c0018",
+      "area_id": "AREA_0055",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 37.01
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0034_c0087",
+      "area_id": "AREA_0056",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.82
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0035_c0031",
+      "area_id": "AREA_0057",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.26
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0037_c0019",
+      "area_id": "AREA_0058",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.64
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0037_c0059",
+      "area_id": "AREA_0059",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.49
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0039_c0033",
+      "area_id": "AREA_0060",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.5
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0039_c0040",
+      "area_id": "AREA_0061",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.98
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0041_c0010",
+      "area_id": "AREA_0062",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.82
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0041_c0047",
+      "area_id": "AREA_0063",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.55
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0043_c0013",
+      "area_id": "AREA_0064",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.15
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0044_c0005",
+      "area_id": "AREA_0065",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.29
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0044_c0039",
+      "area_id": "AREA_0066",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.76
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0044_c0042",
+      "area_id": "AREA_0067",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.49
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0045_c0023",
+      "area_id": "AREA_0068",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.42
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0045_c0028",
+      "area_id": "AREA_0069",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.51
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0046_c0020",
+      "area_id": "AREA_0070",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.01
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0046_c0073",
+      "area_id": "AREA_0071",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 33.65
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0047_c0023",
+      "area_id": "AREA_0072",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.98
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0047_c0026",
+      "area_id": "AREA_0073",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.03
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0047_c0033",
+      "area_id": "AREA_0074",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.19
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0051_c0028",
+      "area_id": "AREA_0075",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.91
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0052_c0079",
+      "area_id": "AREA_0076",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.32
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0053_c0074",
+      "area_id": "AREA_0077",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.71
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0054_c0004",
+      "area_id": "AREA_0078",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.94
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0054_c0027",
+      "area_id": "AREA_0079",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.62
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0055_c0001",
+      "area_id": "AREA_0080",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.33
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0056_c0044",
+      "area_id": "AREA_0081",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.45
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0057_c0013",
+      "area_id": "AREA_0082",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.52
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0057_c0020",
+      "area_id": "AREA_0083",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.79
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0057_c0031",
+      "area_id": "AREA_0084",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.04
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0058_c0007",
+      "area_id": "AREA_0085",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.04
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0059_c0004",
+      "area_id": "AREA_0086",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.25
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0061_c0017",
+      "area_id": "AREA_0087",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.33
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0062_c0036",
+      "area_id": "AREA_0088",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.03
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0065_c0018",
+      "area_id": "AREA_0089",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.05
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0066_c0010",
+      "area_id": "AREA_0090",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.42
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0067_c0003",
+      "area_id": "AREA_0091",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.25
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0067_c0012",
+      "area_id": "AREA_0092",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.95
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0067_c0015",
+      "area_id": "AREA_0093",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.58
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0067_c0051",
+      "area_id": "AREA_0094",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.71
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0070_c0002",
+      "area_id": "AREA_0095",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.21
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0070_c0007",
+      "area_id": "AREA_0096",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.43
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0071_c0087",
+      "area_id": "AREA_0097",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.49
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0073_c0025",
+      "area_id": "AREA_0098",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.69
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0074_c0034",
+      "area_id": "AREA_0099",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.14
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0075_c0004",
+      "area_id": "AREA_0100",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.02
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0075_c0084",
+      "area_id": "AREA_0101",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.81
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0076_c0015",
+      "area_id": "AREA_0102",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.34
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0076_c0080",
+      "area_id": "AREA_0103",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.08
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0078_c0001",
+      "area_id": "AREA_0104",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 33.02
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0078_c0035",
+      "area_id": "AREA_0105",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 33.83
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0079_c0011",
+      "area_id": "AREA_0106",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.79
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0081_c0004",
+      "area_id": "AREA_0107",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 36.22
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0082_c0078",
+      "area_id": "AREA_0108",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.17
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0083_c0076",
+      "area_id": "AREA_0109",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.33
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0084_c0006",
+      "area_id": "AREA_0110",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.34
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0084_c0013",
+      "area_id": "AREA_0111",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.34
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0085_c0011",
+      "area_id": "AREA_0112",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.4
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0085_c0031",
+      "area_id": "AREA_0113",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.3
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0086_c0004",
+      "area_id": "AREA_0114",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.03
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0086_c0016",
+      "area_id": "AREA_0115",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.07
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0088_c0019",
+      "area_id": "AREA_0116",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.64
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0088_c0083",
+      "area_id": "AREA_0117",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.97
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0089_c0008",
+      "area_id": "AREA_0118",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.52
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0090_c0001",
+      "area_id": "AREA_0119",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.24
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0090_c0021",
+      "area_id": "AREA_0120",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 34.99
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0092_c0003",
+      "area_id": "AREA_0121",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 35.09
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    },
+    {
+      "location_id": "VAD_ASA_DEMO",
+      "cell_id": "CELL_r0092_c0085",
+      "area_id": "AREA_0122",
+      "timestamp": "2026-12-24T18:30:00+05:30",
+      "prediction_method": "rule_based_screening",
+      "risk_score": 20,
+      "risk_category": "LOW",
+      "contributing_factors": [
+        {
+          "factor": "rainfall_intensity_mm_per_hour",
+          "value": 0.0,
+          "points": 0
+        },
+        {
+          "factor": "potential_low_lying_area",
+          "value": true,
+          "points": 20,
+          "elevation_m": 33.93
+        },
+        {
+          "factor": "runoff_after_drainage_m3_per_second",
+          "value": null,
+          "runoff_m3_per_second": null,
+          "drainage_outflow_m3_per_second": null,
+          "points": 0
+        },
+        {
+          "factor": "estimated_accumulation_m3",
+          "value": null,
+          "points": 0
+        }
+      ],
+      "data_quality": "incomplete",
+      "source_data_types": [
+        "FORECAST",
+        "GIS_ELEVATION_DSM",
+        "GIS_FLOOD_PRONE_AREAS"
+      ]
+    }
+  ],
+  "message": "Rule-based screening predictions are available for the latest timestamp (one summary per flagged low-lying area), but some hydrology inputs are missing. Results are not verified flood detections or flood-depth estimates."
+}

@@ -35,3 +35,5 @@ DRAINAGE_JSON_PATH = HYDROLOGY_OUTPUTS_DIR / "drainage.json"
 WATER_ACCUMULATION_JSON_PATH = (
     HYDROLOGY_OUTPUTS_DIR / "water_accumulation.json"
 )
+AI_MODEL_OUTPUTS_DIR = REPO_ROOT / "ai_model" / "outputs"
+FLOOD_RISK_JSON_PATH = AI_MODEL_OUTPUTS_DIR / "flood_risk.json"

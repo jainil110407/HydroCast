@@ -55,18 +55,53 @@ def _make_prediction(
     }
 
 
-def predict(inputs: dict[str, Any]) -> dict[str, Any]:
-    """Build the backend-compatible flood-risk response from loaded inputs."""
-    engineered = build_features(inputs)
-    predictions: list[dict[str, Any]] = []
+def _select_latest_features(features: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep only features from the latest ISO timestamp (if timestamps exist)."""
+    timestamps = [
+        f.get("timestamp")
+        for f in features
+        if isinstance(f.get("timestamp"), str) and f.get("timestamp")
+    ]
+    if not timestamps:
+        return features
 
-    for feature in engineered["features"]:
+    latest_ts = max(timestamps)
+    return [f for f in features if f.get("timestamp") == latest_ts]
+
+
+def predict(inputs: dict[str, Any]) -> dict[str, Any]:
+    """Build a compact, backend-compatible flood-risk response (1 row per area_id)."""
+    engineered = build_features(inputs)
+    latest_features = _select_latest_features(engineered["features"])
+
+    by_area: dict[str, dict[str, Any]] = {}
+    fallback_prediction: dict[str, Any] | None = None
+
+    for feature in latest_features:
         areas = feature.get("flood_prone_areas")
         if isinstance(areas, list) and areas:
             for area in areas:
-                predictions.append(_make_prediction(feature, area, inputs))
+                area_id = area.get("area_id")
+                if not area_id:
+                    continue
+                candidate = _make_prediction(feature, area, inputs)
+                existing = by_area.get(area_id)
+                if existing is None or candidate["risk_score"] > existing["risk_score"]:
+                    by_area[area_id] = candidate
         else:
-            predictions.append(_make_prediction(feature, None, inputs))
+            candidate = _make_prediction(feature, None, inputs)
+            if (
+                fallback_prediction is None
+                or candidate["risk_score"] > fallback_prediction["risk_score"]
+            ):
+                fallback_prediction = candidate
+
+    if by_area:
+        predictions = [by_area[area_id] for area_id in sorted(by_area)]
+    elif fallback_prediction is not None:
+        predictions = [fallback_prediction]
+    else:
+        predictions = []
 
     if not predictions:
         status = "unavailable"
@@ -79,16 +114,18 @@ def predict(inputs: dict[str, Any]) -> dict[str, Any]:
         status = "partial"
         model_status = "ready"
         message = (
-            "Rule-based screening predictions are available, but some inputs are "
-            "missing. Results are not verified flood detections or flood-depth "
-            "estimates."
+            "Rule-based screening predictions are available for the latest "
+            "timestamp (one summary per flagged low-lying area), but some "
+            "hydrology inputs are missing. Results are not verified flood "
+            "detections or flood-depth estimates."
         )
     else:
         status = "available"
         model_status = "ready"
         message = (
-            "Rule-based screening predictions are available. Results are not "
-            "verified flood detections or flood-depth estimates."
+            "Rule-based screening predictions are available for the latest "
+            "timestamp (one summary per flagged low-lying area). Results are "
+            "not verified flood detections or flood-depth estimates."
         )
 
     return {
