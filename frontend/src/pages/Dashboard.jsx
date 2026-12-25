@@ -54,9 +54,6 @@ function Dashboard() {
     <div className="mx-auto max-w-[1600px] space-y-5">
       <div>
         <h1 className="text-xl font-semibold text-white">Operational overview</h1>
-        <p className="mt-1 text-sm text-slate-400">
-          Alkapuri · Sayajigunj · Akota — repository output review
-        </p>
       </div>
 
       <div className="grid gap-px border border-slate-700/70 bg-slate-700/70 sm:grid-cols-3">
