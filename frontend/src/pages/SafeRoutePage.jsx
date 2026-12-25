@@ -4,6 +4,24 @@ import SafeRoutePanel from '../components/routes/SafeRoutePanel'
 import { postSafeRouteByCoordinates } from '../services/api'
 
 const VADODARA_VIEWBOX = '73.05,22.40,73.35,22.20'
+const ROUTE_STORAGE_KEY = 'hydrocast.safe-route.v1'
+
+function readSavedRoute() {
+  try {
+    const saved = JSON.parse(
+      localStorage.getItem(ROUTE_STORAGE_KEY) ?? 'null',
+    )
+
+    if (!saved || typeof saved !== 'object' || Array.isArray(saved)) {
+      return null
+    }
+
+    return saved
+  } catch (error) {
+    console.error('Could not restore the saved route:', error)
+    return null
+  }
+}
 
 async function searchAddresses(query) {
   if (query.trim().length < 3) return []
@@ -93,24 +111,59 @@ function AddressInput({
 }
 
 function SafeRoutePage() {
-  const [originText, setOriginText] = useState('')
-  const [destinationText, setDestinationText] = useState('')
-  const [originSuggestions, setOriginSuggestions] = useState([])
-  const [destinationSuggestions, setDestinationSuggestions] = useState([])
-  const [origin, setOrigin] = useState(null)
-  const [destination, setDestination] = useState(null)
-  const [searching, setSearching] = useState({
-    origin: false,
-    destination: false,
-  })
+const [savedRoute] = useState(readSavedRoute)
+
+const [originText, setOriginText] = useState(savedRoute?.originText ?? '')
+const [destinationText, setDestinationText] = useState(
+  savedRoute?.destinationText ?? '',
+)
+const [origin, setOrigin] = useState(savedRoute?.origin ?? null)
+const [destination, setDestination] = useState(
+  savedRoute?.destination ?? null,
+)
+
+const [originSuggestions, setOriginSuggestions] = useState([])
+const [destinationSuggestions, setDestinationSuggestions] = useState([])
+const [searching, setSearching] = useState({
+  origin: false,
+  destination: false,
+})
+
 const [routeState, setRouteState] = useState({
   loading: false,
   error: null,
-  result: null,
-  startAddress: null,
-  destinationAddress: null,
+  result: savedRoute?.result ?? null,
+  startAddress: savedRoute?.startAddress ?? null,
+  destinationAddress: savedRoute?.destinationAddress ?? null,
 })
-  const [error, setError] = useState(null)
+
+const [error, setError] = useState(null)
+useEffect(() => {
+  try {
+    localStorage.setItem(
+      ROUTE_STORAGE_KEY,
+      JSON.stringify({
+        originText,
+        destinationText,
+        origin,
+        destination,
+        result: routeState.result,
+        startAddress: routeState.startAddress,
+        destinationAddress: routeState.destinationAddress,
+      }),
+    )
+  } catch (storageError) {
+    console.error('Could not save the route:', storageError)
+  }
+}, [
+  originText,
+  destinationText,
+  origin,
+  destination,
+  routeState.result,
+  routeState.startAddress,
+  routeState.destinationAddress,
+])
 
   useEffect(() => {
     if (originText.trim().length < 3) {
@@ -312,9 +365,27 @@ function handleDestinationChange(value) {
         </div>
 
         <div>
-          <FloodMap
+ <FloodMap
   compact
   routeGeometry={routeState.result?.route?.geometry ?? null}
+  originCoordinate={
+    routeState.result?.start_coordinate ??
+    (origin
+      ? {
+          latitude: Number(origin.lat),
+          longitude: Number(origin.lon),
+        }
+      : null)
+  }
+  destinationCoordinate={
+    routeState.result?.destination_coordinate ??
+    (destination
+      ? {
+          latitude: Number(destination.lat),
+          longitude: Number(destination.lon),
+        }
+      : null)
+  }
 />
           <p className="mt-2 text-xs text-slate-500">
             The map shows calculated route geometry and distance. It does not

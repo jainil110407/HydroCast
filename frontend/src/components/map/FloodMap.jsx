@@ -6,9 +6,15 @@ import { getGisLayers } from '../../services/api'
 
 const bounds = [[73.165, 22.29], [73.19, 22.315]]
 
-function FloodMap({ compact = false, routeGeometry = null }) {
+function FloodMap({
+  compact = false,
+  routeGeometry = null,
+  originCoordinate = null,
+  destinationCoordinate = null,
+}) {
   const container = useRef(null)
   const mapRef = useRef(null)
+  const markerRefs = useRef([])
   const [layers, setLayers] = useState({
     elevation: false,
     roads: true,
@@ -171,6 +177,8 @@ function FloodMap({ compact = false, routeGeometry = null }) {
 
     return () => {
       active = false
+      markerRefs.current.forEach((marker) => marker.remove())
+      markerRefs.current = []
       map.remove()
       mapRef.current = null
     }
@@ -206,43 +214,117 @@ function FloodMap({ compact = false, routeGeometry = null }) {
     const map = mapRef.current
     if (!map || status !== 'ready') return
 
-    const source = map.getSource('route')
+    const routeSource = map.getSource('route')
 
-    if (!routeGeometry) {
-      if (source) {
-        source.setData({ type: 'FeatureCollection', features: [] })
+    if (routeGeometry) {
+      const routeFeature = {
+        type: 'Feature',
+        geometry: routeGeometry,
+        properties: {},
+      }
+
+      if (routeSource) {
+        routeSource.setData(routeFeature)
+      } else {
+        map.addSource('route', {
+          type: 'geojson',
+          data: routeFeature,
+        })
+        map.addLayer({
+          id: 'route-casing',
+          type: 'line',
+          source: 'route',
+          paint: {
+            'line-color': '#ffffff',
+            'line-width': 9,
+            'line-opacity': 0.9,
+          },
+        })
+        map.addLayer({
+          id: 'route-line',
+          type: 'line',
+          source: 'route',
+          paint: {
+            'line-color': '#2563eb',
+            'line-width': 5,
+            'line-opacity': 1,
+          },
+        })
+      }
+
+      if (map.getLayer('route-casing')) {
+        map.setLayoutProperty('route-casing', 'visibility', 'visible')
+      }
+      if (map.getLayer('route-line')) {
+        map.setLayoutProperty('route-line', 'visibility', 'visible')
+      }
+    } else {
+      if (routeSource) {
+        routeSource.setData({
+          type: 'FeatureCollection',
+          features: [],
+        })
+      }
+      if (map.getLayer('route-casing')) {
+        map.setLayoutProperty('route-casing', 'visibility', 'none')
+      }
+      if (map.getLayer('route-line')) {
         map.setLayoutProperty('route-line', 'visibility', 'none')
       }
-      return
     }
 
-    const routeFeature = {
-      type: 'Feature',
-      geometry: routeGeometry,
-      properties: {},
-    }
+    markerRefs.current.forEach((marker) => marker.remove())
 
-    if (source) {
-      source.setData(routeFeature)
-    } else {
-      map.addSource('route', {
-        type: 'geojson',
-        data: routeFeature,
+    const endpoints = [
+      { coordinate: originCoordinate, color: '#64748b', label: 'Origin' },
+      {
+        coordinate: destinationCoordinate,
+        color: '#dc2626',
+        label: 'Destination',
+      },
+    ].filter(
+      ({ coordinate }) =>
+        Number.isFinite(coordinate?.latitude) &&
+        Number.isFinite(coordinate?.longitude),
+    )
+
+    markerRefs.current = endpoints.map(({ coordinate, color, label }) =>
+      new maplibregl.Marker({ color })
+        .setLngLat([coordinate.longitude, coordinate.latitude])
+        .setPopup(new maplibregl.Popup({ offset: 25 }).setText(label))
+        .addTo(map),
+    )
+
+    const routeCoordinates =
+      routeGeometry?.type === 'MultiLineString'
+        ? routeGeometry.coordinates.flat()
+        : routeGeometry?.type === 'LineString'
+          ? routeGeometry.coordinates
+          : []
+    const endpointCoordinates = endpoints.map(({ coordinate }) => [
+      coordinate.longitude,
+      coordinate.latitude,
+    ])
+    const allCoordinates = [...routeCoordinates, ...endpointCoordinates]
+
+    if (allCoordinates.length > 0) {
+      const routeBounds = new maplibregl.LngLatBounds()
+      allCoordinates.forEach((coordinate) => routeBounds.extend(coordinate))
+
+      map.fitBounds(routeBounds, {
+        padding: { top: 35, bottom: 35, left: 45, right: 45 },
+        maxZoom: 16,
+        duration: 600,
       })
-      map.addLayer({
-        id: 'route-line',
-        type: 'line',
-        source: 'route',
-        paint: {
-          'line-color': '#22d3ee',
-          'line-width': 5,
-          'line-opacity': 0.95,
-        },
-      })
     }
-
-    map.setLayoutProperty('route-line', 'visibility', 'visible')
-  }, [routeGeometry, status])
+  }, [
+    routeGeometry,
+    originCoordinate?.latitude,
+    originCoordinate?.longitude,
+    destinationCoordinate?.latitude,
+    destinationCoordinate?.longitude,
+    status,
+  ])
 
   const toggle = (key) => {
     setLayers((current) => ({ ...current, [key]: !current[key] }))
@@ -273,15 +355,25 @@ function FloodMap({ compact = false, routeGeometry = null }) {
       )}
 
       {status === 'ready' && (
-        <div className="absolute bottom-3 left-3 max-w-[260px] border border-slate-600 bg-hydro-surface/95 p-3 text-xs text-slate-200 shadow-lg">
-          <p className="mb-2 font-semibold text-white">Layers</p>
+        <div
+          className={
+            compact
+              ? 'mt-3 flex flex-wrap items-start gap-x-5 gap-y-2 border border-slate-600 bg-hydro-surface/95 p-3 text-xs text-slate-200'
+              : 'absolute bottom-3 left-3 max-w-[260px] border border-slate-600 bg-hydro-surface/95 p-3 text-xs text-slate-200 shadow-lg'
+          }
+        >
+          <p
+            className={`mb-2 font-semibold text-white ${compact ? 'w-full' : ''}`}
+          >
+            Layers
+          </p>
           {[
             ['elevation', 'Elevation cells'],
             ['roads', 'Road network'],
             ['lowAreas', 'Potential low-lying areas'],
           ].map(([key, label]) => (
             <label
-              className="mb-1 flex cursor-pointer items-center gap-2"
+              className={`mb-1 flex cursor-pointer items-center gap-2 ${compact ? 'min-w-[140px]' : ''}`}
               key={key}
             >
               <input
@@ -292,7 +384,9 @@ function FloodMap({ compact = false, routeGeometry = null }) {
               {label}
             </label>
           ))}
-          <p className="mt-2 border-t border-slate-600 pt-2 leading-4 text-slate-400">
+          <p
+            className={`mt-2 border-t border-slate-600 pt-2 leading-4 text-slate-400 ${compact ? 'w-full' : ''}`}
+          >
             Orange areas are terrain indicators only, not confirmed active
             flooding. Roads are not safe-route results.
           </p>
