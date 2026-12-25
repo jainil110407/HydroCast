@@ -3,22 +3,15 @@ import FloodMap from '../components/map/FloodMap'
 import SafeRoutePanel from '../components/routes/SafeRoutePanel'
 import { postSafeRouteByCoordinates } from '../services/api'
 
-const VADODARA_VIEWBOX = '73.05,22.40,73.35,22.20'
-const ROUTE_STORAGE_KEY = 'hydrocast.safe-route.v1'
+const VADODARA_VIEWBOX = '73.14,22.36,73.24,22.25'
+const STORAGE_KEY = 'hydrocast_saved_route_v1'
 
-function readSavedRoute() {
+function loadSavedRoute() {
   try {
-    const saved = JSON.parse(
-      localStorage.getItem(ROUTE_STORAGE_KEY) ?? 'null',
-    )
-
-    if (!saved || typeof saved !== 'object' || Array.isArray(saved)) {
-      return null
-    }
-
-    return saved
-  } catch (error) {
-    console.error('Could not restore the saved route:', error)
+    const raw = window.localStorage.getItem(STORAGE_KEY)
+    if (!raw) return null
+    return JSON.parse(raw)
+  } catch {
     return null
   }
 }
@@ -46,23 +39,26 @@ async function searchAddresses(query) {
 
   return response.json()
 }
+
 async function reverseAddress(latitude, longitude) {
-  const params = new URLSearchParams({
-    format: 'jsonv2',
-    lat: String(latitude),
-    lon: String(longitude),
-  })
+  try {
+    const params = new URLSearchParams({
+      format: 'jsonv2',
+      lat: String(latitude),
+      lon: String(longitude),
+    })
 
-  const response = await fetch(
-    `https://nominatim.openstreetmap.org/reverse?${params.toString()}`,
-  )
+    const response = await fetch(
+      `https://nominatim.openstreetmap.org/reverse?${params.toString()}`,
+    )
 
-  if (!response.ok) {
+    if (!response.ok) return null
+    return await response.json()
+  } catch {
     return null
   }
-
-  return response.json()
 }
+
 function AddressInput({
   id,
   label,
@@ -111,62 +107,63 @@ function AddressInput({
 }
 
 function SafeRoutePage() {
-const [savedRoute] = useState(readSavedRoute)
+  const saved = loadSavedRoute()
 
-const [originText, setOriginText] = useState(savedRoute?.originText ?? '')
-const [destinationText, setDestinationText] = useState(
-  savedRoute?.destinationText ?? '',
-)
-const [origin, setOrigin] = useState(savedRoute?.origin ?? null)
-const [destination, setDestination] = useState(
-  savedRoute?.destination ?? null,
-)
+  const [originText, setOriginText] = useState(saved?.originText ?? '')
+  const [destinationText, setDestinationText] = useState(
+    saved?.destinationText ?? '',
+  )
+  const [originSuggestions, setOriginSuggestions] = useState([])
+  const [destinationSuggestions, setDestinationSuggestions] = useState([])
+  const [origin, setOrigin] = useState(saved?.origin ?? null)
+  const [destination, setDestination] = useState(saved?.destination ?? null)
+  const [searching, setSearching] = useState({
+    origin: false,
+    destination: false,
+  })
+  const [routeState, setRouteState] = useState({
+    loading: false,
+    error: null,
+    result: saved?.result ?? null,
+    startAddress: saved?.startAddress ?? null,
+    destinationAddress: saved?.destinationAddress ?? null,
+  })
+  const [error, setError] = useState(null)
 
-const [originSuggestions, setOriginSuggestions] = useState([])
-const [destinationSuggestions, setDestinationSuggestions] = useState([])
-const [searching, setSearching] = useState({
-  origin: false,
-  destination: false,
-})
-
-const [routeState, setRouteState] = useState({
-  loading: false,
-  error: null,
-  result: savedRoute?.result ?? null,
-  startAddress: savedRoute?.startAddress ?? null,
-  destinationAddress: savedRoute?.destinationAddress ?? null,
-})
-
-const [error, setError] = useState(null)
-useEffect(() => {
-  try {
-    localStorage.setItem(
-      ROUTE_STORAGE_KEY,
-      JSON.stringify({
-        originText,
-        destinationText,
-        origin,
-        destination,
-        result: routeState.result,
-        startAddress: routeState.startAddress,
-        destinationAddress: routeState.destinationAddress,
-      }),
-    )
-  } catch (storageError) {
-    console.error('Could not save the route:', storageError)
-  }
-}, [
-  originText,
-  destinationText,
-  origin,
-  destination,
-  routeState.result,
-  routeState.startAddress,
-  routeState.destinationAddress,
-])
+  // Persist route & inputs across tab switches and page refreshes
+  useEffect(() => {
+    try {
+      if (!originText && !destinationText && !routeState.result) {
+        window.localStorage.removeItem(STORAGE_KEY)
+        return
+      }
+      window.localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({
+          originText,
+          destinationText,
+          origin,
+          destination,
+          result: routeState.result,
+          startAddress: routeState.startAddress,
+          destinationAddress: routeState.destinationAddress,
+        }),
+      )
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [
+    originText,
+    destinationText,
+    origin,
+    destination,
+    routeState.result,
+    routeState.startAddress,
+    routeState.destinationAddress,
+  ])
 
   useEffect(() => {
-    if (originText.trim().length < 3) {
+    if (originText.trim().length < 3 || origin) {
       setOriginSuggestions([])
       return
     }
@@ -183,10 +180,10 @@ useEffect(() => {
     }, 350)
 
     return () => window.clearTimeout(timeoutId)
-  }, [originText])
+  }, [originText, origin])
 
   useEffect(() => {
-    if (destinationText.trim().length < 3) {
+    if (destinationText.trim().length < 3 || destination) {
       setDestinationSuggestions([])
       return
     }
@@ -203,102 +200,131 @@ useEffect(() => {
     }, 350)
 
     return () => window.clearTimeout(timeoutId)
-  }, [destinationText])
+  }, [destinationText, destination])
 
-function handleOriginChange(value) {
-  setOriginText(value)
-  setOrigin(null)
-  setRouteState({
-    loading: false,
-    error: null,
-    result: null,
-    startAddress: null,
-    destinationAddress: null,
-  })
-  setError(null)
-}
-
-function handleDestinationChange(value) {
-  setDestinationText(value)
-  setDestination(null)
-  setRouteState({
-    loading: false,
-    error: null,
-    result: null,
-    startAddress: null,
-    destinationAddress: null,
-  })
-  setError(null)
-}
-
-  async function handleSubmit(event) {
-  event.preventDefault()
-
-  if (!origin || !destination) {
-    setRouteState({
-      loading: false,
-      error: 'Select an origin and destination from the address suggestions.',
-      result: null,
-      startAddress: null,
-      destinationAddress: null,
-    })
-    return
-  }
-
-  setRouteState({
-    loading: true,
-    error: null,
-    result: null,
-    startAddress: null,
-    destinationAddress: null,
-  })
-
-  try {
-    const result = await postSafeRouteByCoordinates({
-      start_latitude: Number(origin.lat),
-      start_longitude: Number(origin.lon),
-      destination_latitude: Number(destination.lat),
-      destination_longitude: Number(destination.lon),
-    })
-
-    const [startAddress, destinationAddress] = await Promise.all([
-      reverseAddress(
-        result.start_coordinate.latitude,
-        result.start_coordinate.longitude,
-      ),
-      reverseAddress(
-        result.destination_coordinate.latitude,
-        result.destination_coordinate.longitude,
-      ),
-    ])
-
+  function handleOriginChange(value) {
+    setOriginText(value)
+    setOrigin(null)
     setRouteState({
       loading: false,
       error: null,
-      result,
-      startAddress,
-      destinationAddress,
-    })
-  } catch (routeError) {
-    setRouteState({
-      loading: false,
-      error:
-        routeError instanceof Error
-          ? routeError.message
-          : 'Route request failed.',
       result: null,
       startAddress: null,
       destinationAddress: null,
     })
+    setError(null)
   }
-}
+
+  function handleDestinationChange(value) {
+    setDestinationText(value)
+    setDestination(null)
+    setRouteState({
+      loading: false,
+      error: null,
+      result: null,
+      startAddress: null,
+      destinationAddress: null,
+    })
+    setError(null)
+  }
+
+  function handleClear() {
+    setOriginText('')
+    setDestinationText('')
+    setOrigin(null)
+    setDestination(null)
+    setOriginSuggestions([])
+    setDestinationSuggestions([])
+    setRouteState({
+      loading: false,
+      error: null,
+      result: null,
+      startAddress: null,
+      destinationAddress: null,
+    })
+    setError(null)
+    try {
+      window.localStorage.removeItem(STORAGE_KEY)
+    } catch {
+      // ignore
+    }
+  }
+
+  async function handleSubmit(event) {
+    event.preventDefault()
+
+    if (!origin || !destination) {
+      setRouteState({
+        loading: false,
+        error: 'Select an origin and destination from the address suggestions.',
+        result: null,
+        startAddress: null,
+        destinationAddress: null,
+      })
+      return
+    }
+
+    setRouteState({
+      loading: true,
+      error: null,
+      result: null,
+      startAddress: null,
+      destinationAddress: null,
+    })
+
+    try {
+      const result = await postSafeRouteByCoordinates({
+        start_latitude: Number(origin.lat),
+        start_longitude: Number(origin.lon),
+        destination_latitude: Number(destination.lat),
+        destination_longitude: Number(destination.lon),
+      })
+
+      // Show route + grey/red markers immediately without waiting for Nominatim
+      setRouteState({
+        loading: false,
+        error: null,
+        result,
+        startAddress: null,
+        destinationAddress: null,
+      })
+
+      const [startAddress, destinationAddress] = await Promise.all([
+        reverseAddress(
+          result.start_coordinate.latitude,
+          result.start_coordinate.longitude,
+        ),
+        reverseAddress(
+          result.destination_coordinate.latitude,
+          result.destination_coordinate.longitude,
+        ),
+      ])
+
+      setRouteState((current) =>
+        current.result === result
+          ? { ...current, startAddress, destinationAddress }
+          : current,
+      )
+    } catch (routeError) {
+      setRouteState({
+        loading: false,
+        error:
+          routeError instanceof Error
+            ? routeError.message
+            : 'Route request failed.',
+        result: null,
+        startAddress: null,
+        destinationAddress: null,
+      })
+    }
+  }
 
   return (
     <div className="mx-auto max-w-[1400px] space-y-5">
       <div>
         <h1 className="text-xl font-semibold text-white">Safe routes</h1>
         <p className="mt-1 text-sm text-slate-400">
-          Search addresses within Vadodara.
+          Search addresses within Vadodara. Grey marker = Origin, Red marker = Destination.
         </p>
       </div>
 
@@ -338,58 +364,61 @@ function handleDestinationChange(value) {
               }}
             />
 
-            {error && (
-              <p className="mt-3 text-sm text-rose-300">{error}</p>
-            )}
+            {error && <p className="mt-3 text-sm text-rose-300">{error}</p>}
 
-            <button
-              type="submit"
-              className="mt-4 w-full bg-hydro-blue px-3 py-2 text-sm font-semibold text-white hover:bg-blue-500"
-            >
-              Check route availability
-            </button>
+            <div className="mt-4 flex gap-2">
+              <button
+                type="submit"
+                className="flex-1 bg-hydro-blue px-3 py-2 text-sm font-semibold text-white hover:bg-blue-500"
+              >
+                Show route
+              </button>
+              <button
+                type="button"
+                onClick={handleClear}
+                className="border border-slate-600 bg-hydro-background px-3 py-2 text-sm text-slate-300 hover:bg-slate-700"
+              >
+                Clear
+              </button>
+            </div>
           </form>
 
-<SafeRoutePanel
-  loading={routeState.loading}
-  error={routeState.error}
-  result={routeState.result}
-  originAddress={
-    routeState.startAddress?.display_name ?? origin?.display_name
-  }
-  destinationAddress={
-    routeState.destinationAddress?.display_name ??
-    destination?.display_name
-  }
-/>
+          <SafeRoutePanel
+            loading={routeState.loading}
+            error={routeState.error}
+            result={routeState.result}
+            originAddress={
+              routeState.startAddress?.display_name ?? origin?.display_name
+            }
+            destinationAddress={
+              routeState.destinationAddress?.display_name ??
+              destination?.display_name
+            }
+          />
         </div>
 
         <div>
- <FloodMap
-  compact
-  routeGeometry={routeState.result?.route?.geometry ?? null}
-  originCoordinate={
-    routeState.result?.start_coordinate ??
-    (origin
-      ? {
-          latitude: Number(origin.lat),
-          longitude: Number(origin.lon),
-        }
-      : null)
-  }
-  destinationCoordinate={
-    routeState.result?.destination_coordinate ??
-    (destination
-      ? {
-          latitude: Number(destination.lat),
-          longitude: Number(destination.lon),
-        }
-      : null)
-  }
-/>
+          <FloodMap
+            compact
+            routeGeometry={routeState.result?.route?.geometry ?? null}
+            originCoordinate={routeState.result?.start_coordinate ?? null}
+            destinationCoordinate={
+              routeState.result?.destination_coordinate ?? null
+            }
+            originLabel={
+              routeState.startAddress?.display_name ??
+              origin?.display_name ??
+              originText
+            }
+            destinationLabel={
+              routeState.destinationAddress?.display_name ??
+              destination?.display_name ??
+              destinationText
+            }
+          />
           <p className="mt-2 text-xs text-slate-500">
-            The map shows calculated route geometry and distance. It does not
-            include live flood-safety assessment or ETA.
+            Shortest-distance route over the GIS road network. Grey marker =
+            Origin, Red marker = Destination.
           </p>
         </div>
       </div>

@@ -14,13 +14,14 @@ DATA_PROCESSED_DIR = GIS_DIR / "data" / "processed"
 OUTPUTS_DIR = GIS_DIR / "outputs"
 
 # ---------------------------------------------------------------------------
-# 2. Demo area: Option A — Sayajigunj / Alkapuri / Akota (Vadodara, Gujarat)
+# 2. Demo area: Full Vadodara (includes New Sama, Karelibaug, Alkapuri,
+#    Sayajigunj, Akota, Manjalpur, Harni)
 #    Format: (west_lon, south_lat, east_lon, north_lat) in EPSG:4326
 # ---------------------------------------------------------------------------
-DEMO_AREA_NAME = "Sayajigunj-Alkapuri-Akota, Vadodara"
-DEMO_BBOX = (73.1650, 22.2900, 73.1900, 22.3150)
+DEMO_AREA_NAME = "Vadodara City (incl. New Sama)"
+DEMO_BBOX = (73.1400, 22.2550, 73.2400, 22.3600)
 
-# Extra margin downloaded/kept around DEMO_BBOX (in meters) to prevent edge errors
+# Extra margin around DEMO_BBOX (in meters) to prevent edge errors
 BUFFER_M = 500.0
 
 # ---------------------------------------------------------------------------
@@ -43,7 +44,7 @@ DEM_ATTRIBUTION = (
     "© Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS "
     "by the European Union and ESA; all rights reserved."
 )
-DEM_TARGET_RES_M = 30.0
+DEM_TARGET_RES_M = 60.0
 
 # Raw & processed raster paths
 RAW_DEM_PATH = DATA_RAW_DIR / "copernicus_glo30_N22_E073.tif"

@@ -4,13 +4,15 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import LoadingSpinner from '../LoadingSpinner'
 import { getGisLayers } from '../../services/api'
 
-const bounds = [[73.165, 22.29], [73.19, 22.315]]
+const bounds = [[73.14, 22.255], [73.24, 22.36]]
 
 function FloodMap({
   compact = false,
   routeGeometry = null,
   originCoordinate = null,
   destinationCoordinate = null,
+  originLabel = null,
+  destinationLabel = null,
 }) {
   const container = useRef(null)
   const mapRef = useRef(null)
@@ -276,11 +278,17 @@ function FloodMap({
     markerRefs.current.forEach((marker) => marker.remove())
 
     const endpoints = [
-      { coordinate: originCoordinate, color: '#64748b', label: 'Origin' },
+      {
+        coordinate: originCoordinate,
+        color: '#64748b',
+        label: originLabel ? `Origin:\n${originLabel}` : 'Origin',
+      },
       {
         coordinate: destinationCoordinate,
         color: '#dc2626',
-        label: 'Destination',
+        label: destinationLabel
+          ? `Destination:\n${destinationLabel}`
+          : 'Destination',
       },
     ].filter(
       ({ coordinate }) =>
@@ -323,6 +331,8 @@ function FloodMap({
     originCoordinate?.longitude,
     destinationCoordinate?.latitude,
     destinationCoordinate?.longitude,
+    originLabel,
+    destinationLabel,
     status,
   ])
 
@@ -384,11 +394,52 @@ function FloodMap({
               {label}
             </label>
           ))}
+          <div
+            className={`mt-2 border-t border-slate-600 pt-2 ${compact ? 'w-full' : ''}`}
+          >
+            <p className="mb-1.5 font-semibold text-white">Legend / Key</p>
+
+            <div className="mb-2">
+              <div
+                className="h-2.5 w-full rounded-sm border border-slate-600"
+                style={{
+                  background:
+                    'linear-gradient(to right, #1d4ed8, #22d3ee, #facc15)',
+                }}
+              />
+              <div className="mt-0.5 flex justify-between text-[10px] text-slate-400">
+                <span>~30 m (Low)</span>
+                <span>~37 m</span>
+                <span>~44 m (High)</span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-[11px] text-slate-300">
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-2.5 w-2.5 shrink-0 border border-orange-400 bg-orange-500/50" />
+                Low-lying area
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-1.5 w-4 shrink-0 border border-white bg-blue-600" />
+                Route
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-slate-500" />
+                Origin (start)
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-red-600" />
+                Destination
+              </span>
+            </div>
+          </div>
+
           <p
             className={`mt-2 border-t border-slate-600 pt-2 leading-4 text-slate-400 ${compact ? 'w-full' : ''}`}
           >
-            Orange areas are terrain indicators only, not confirmed active
-            flooding. Roads are not safe-route results.
+            Dark blue shows lower elevation (not active flooding). Orange areas
+            are terrain indicators only. DSM heights may include buildings and
+            trees.
           </p>
         </div>
       )}

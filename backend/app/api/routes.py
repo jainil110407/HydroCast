@@ -47,6 +47,9 @@ def haversine_meters(lat1, lon1, lat2, lon2):
     )
 
 
+MAX_SNAP_DISTANCE_M = 500.0
+
+
 def find_nearest_node(road_data, latitude, longitude):
     nearest = None
     nearest_distance = float("inf")
@@ -85,6 +88,12 @@ def find_nearest_node(road_data, latitude, longitude):
 
     if nearest is None:
         raise RoutingDataError("No routing nodes were found.")
+
+    if nearest_distance > MAX_SNAP_DISTANCE_M:
+        raise RouteNodeNotFoundError(
+            f"Selected location is {nearest_distance / 1000:.1f} km outside "
+            "the loaded GIS road network coverage."
+        )
 
     return nearest
 
